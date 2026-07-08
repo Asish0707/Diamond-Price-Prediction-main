@@ -1,0 +1,23 @@
+artifact_path: file:///C:/Users/VICTUS/OneDrive/Desktop/data science/My_Projects/Diamond-Price-Prediction-main/mlruns/0/models/m-fcb2b122ad8e4cf1ac78669f0ff2ef0b/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.12.2
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.14.0
+model_id: m-fcb2b122ad8e4cf1ac78669f0ff2ef0b
+model_size_bytes: 7781
+model_uuid: m-fcb2b122ad8e4cf1ac78669f0ff2ef0b
+prompts: null
+run_id: 6d8287e4c5654ec888969f1b63f17e7a
+utc_time_created: '2026-07-08 17:36:12.212840'
